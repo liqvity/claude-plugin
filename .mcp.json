@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "liqvity": {
+      "type": "http",
+      "url": "https://app.liqvity.com/api/mcp"
+    }
+  }
+}

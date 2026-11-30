@@ -1,0 +1,14 @@
+{
+  "name": "liqvity",
+  "description": "Official Liqvity plugins for Claude: work private-equity secondaries deals, data rooms and sale setup on Liqvity.",
+  "owner": {
+    "name": "Liqvity"
+  },
+  "plugins": [
+    {
+      "name": "liqvity",
+      "source": "./",
+      "description": "Liqvity private-equity secondaries marketplace for Claude."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "liqvity",
+  "version": "0.1.0",
+  "description": "Work your Liqvity private-equity secondaries deals from Claude: action queue, deals, data rooms, bids and sale setup, through the Liqvity MCP server.",
+  "author": {
+    "name": "Liqvity"
+  },
+  "homepage": "https://liqvity.com",
+  "keywords": [
+    "liqvity",
+    "private-equity",
+    "secondaries",
+    "data-room",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://liqvity.com/legal/privacy/",
+  "license": "MIT"
+}
